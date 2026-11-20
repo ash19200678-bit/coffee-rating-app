@@ -1,0 +1,39 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5e6d3;
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    color: #5c3317;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.coffee-card {
+    background: white;
+    padding: 25px;
+    width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #aaa;
+}
+
+button {
+    background: #754321;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4b2815;
+}
